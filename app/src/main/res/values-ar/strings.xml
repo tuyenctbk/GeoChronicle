@@ -228,5 +228,17 @@
     <string name="tts_init_failed">فشل تهيئة محرك تحويل النص إلى كلام.</string>
     <string name="error_location_permission_not_granted">لم يتم منح إذن الموقع.</string>
     <string name="error_gps_unavailable">موقع GPS غير متاح حاليًا.</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">تحديث متاح</string>
+    <string name="in_app_update_available_desc">يتوفر إصدار أحدث على Google Play.</string>
+    <string name="in_app_update_btn_update">تحديث الآن</string>
+    <string name="in_app_update_downloading">جارٍ تنزيل التحديث…</string>
+    <string name="in_app_update_downloading_progress">جارٍ تنزيل التحديث (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">التحديث جاهز للتثبيت</string>
+    <string name="in_app_update_ready_desc">أعد تشغيل التطبيق لإكمال التحديث.</string>
+    <string name="in_app_update_btn_restart">إعادة التشغيل</string>
+    <string name="in_app_update_btn_dismiss">تجاهل</string>
+    <string name="in_app_update_installing">جارٍ تثبيت التحديث…</string>
 </resources>
 
